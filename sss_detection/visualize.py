@@ -1,44 +1,27 @@
-"""可视化模块 —— 检测结果叠加、瀑布图显示、报告生成。"""
-
-from __future__ import annotations
-
 from pathlib import Path
-from typing import List, Optional, Tuple
 
 import cv2
 import numpy as np
 
 from .detector import Detection
 
-# 类别颜色映射
 _CLASS_COLORS = {
-    "mine_like":       (0, 0, 255),     # 红色
-    "wreck_like":      (255, 0, 0),     # 蓝色
-    "pipe_like":       (0, 255, 255),   # 黄色
-    "rock_like":       (128, 128, 128), # 灰色
-    "buried_object":   (255, 0, 255),   # 品红
-    "paired_object":   (0, 255, 0),     # 绿色
-    "shadow":          (0, 128, 128),   # 暗青色
-    "highlight":       (128, 0, 128),   # 紫色
-    "highlight_only":  (200, 200, 0),   # 暗黄
-    "possible_buried": (128, 128, 0),   # 橄榄
-    "unknown_object":  (255, 255, 255), # 白色
+    "mine_like":       (0, 0, 255),
+    "wreck_like":      (255, 0, 0),
+    "pipe_like":       (0, 255, 255),
+    "rock_like":       (128, 128, 128),
+    "buried_object":   (255, 0, 255),
+    "paired_object":   (0, 255, 0),
+    "shadow":          (0, 128, 128),
+    "highlight":       (128, 0, 128),
+    "highlight_only":  (200, 200, 0),
+    "possible_buried": (128, 128, 0),
+    "unknown_object":  (255, 255, 255),
 }
 
 
-def draw_detections(
-    image: np.ndarray,
-    detections: List[Detection],
-    show_labels: bool = True,
-    show_confidence: bool = True,
-    line_thickness: int = 2,
-    font_scale: float = 0.5,
-) -> np.ndarray:
-    """在声纳图像上绘制检测框和标签。
-
-    返回 BGR 彩色图像。
-    """
-    # 转为 3 通道
+def draw_detections(image, detections, show_labels=True, show_confidence=True,
+                    line_thickness=2, font_scale=0.5):
     if image.ndim == 2:
         disp = cv2.cvtColor((np.clip(image, 0, 1) * 255).astype(np.uint8),
                             cv2.COLOR_GRAY2BGR)
@@ -49,14 +32,11 @@ def draw_detections(
         color = _CLASS_COLORS.get(det.class_name, (255, 255, 255))
         x, y, w, h = det.bbox
 
-        # 画框
         cv2.rectangle(disp, (x, y), (x + w, y + h), color, line_thickness)
 
-        # 画质心
         cx, cy = int(det.centroid[0]), int(det.centroid[1])
         cv2.circle(disp, (cx, cy), 3, color, -1)
 
-        # 标签
         if show_labels:
             label = det.class_name
             if show_confidence:
@@ -69,13 +49,8 @@ def draw_detections(
     return disp
 
 
-def create_report(
-    image: np.ndarray,
-    detections: List[Detection],
-    output_path: str,
-    title: str = "Side-Scan Sonar Object Detection Report",
-):
-    """生成检测报告图像 —— 包含原始图 + 检测结果图并排。"""
+def create_report(image, detections, output_path,
+                  title="Side-Scan Sonar Object Detection Report"):
     result = draw_detections(image, detections)
 
     if image.ndim == 2:
@@ -84,7 +59,6 @@ def create_report(
     else:
         original = image.copy()
 
-    # 并排显示
     h = max(original.shape[0], result.shape[0])
     pad_o = np.zeros((h - original.shape[0], original.shape[1], 3), dtype=np.uint8)
     pad_r = np.zeros((h - result.shape[0], result.shape[1], 3), dtype=np.uint8)
@@ -93,19 +67,18 @@ def create_report(
 
     combined = np.hstack([original_padded, result_padded])
 
-    # 标题
     cv2.putText(combined, "Original", (10, 25),
                 cv2.FONT_HERSHEY_SIMPLEX, 0.8, (0, 255, 0), 2)
     cv2.putText(combined, "Detections", (original.shape[1] + 10, 25),
                 cv2.FONT_HERSHEY_SIMPLEX, 0.8, (0, 255, 0), 2)
 
-    # 底部统计信息
     info_lines = [
-        f"Total detections: {len(detections)}",
-        *(f"  [{d.class_name}] conf={d.confidence:.2f} area={d.area:.0f}px" for d in detections[:10]),
+        f"Total: {len(detections)}",
+        *(f"  [{d.class_name}] conf={d.confidence:.2f} area={d.area:.0f}px"
+          for d in detections[:10]),
     ]
     if len(detections) > 10:
-        info_lines.append(f"  ... and {len(detections) - 10} more")
+        info_lines.append(f"  ... +{len(detections) - 10} more")
 
     y_off = h + 30
     for line in info_lines:
@@ -118,13 +91,7 @@ def create_report(
     return combined
 
 
-def show_detections(
-    image: np.ndarray,
-    detections: List[Detection],
-    window_name: str = "SSS Detections",
-    wait_key: bool = True,
-):
-    """在 OpenCV 窗口中显示检测结果。"""
+def show_detections(image, detections, window_name="SSS Detections", wait_key=True):
     disp = draw_detections(image, detections)
     cv2.namedWindow(window_name, cv2.WINDOW_NORMAL)
     cv2.resizeWindow(window_name, 1200, 600)
