@@ -1,0 +1,397 @@
+{
+  "timestamp": "2026-05-23T11:32:00.518836",
+  "num_detections": 17,
+  "detections": [
+    {
+      "bbox": [
+        187,
+        410,
+        11,
+        26
+      ],
+      "centroid": [
+        191.25925925925927,
+        422.1666666666667
+      ],
+      "area": 216.0,
+      "confidence": 0.18,
+      "class_name": "buried_object",
+      "features": {
+        "eccentricity": 0.94064169240252,
+        "solidity": 0.8120300751879699,
+        "extent": 0.7552447552447552,
+        "major_axis_length": 30.422008304007445,
+        "minor_axis_length": 10.325267556819087,
+        "orientation": -0.07978958554173798
+      }
+    },
+    {
+      "bbox": [
+        0,
+        275,
+        400,
+        325
+      ],
+      "centroid": [
+        195.01064972588532,
+        429.5739183582753
+      ],
+      "area": 107984.0,
+      "confidence": 0.1,
+      "class_name": "rock_like",
+      "features": {
+        "eccentricity": 0.659982147515535,
+        "solidity": 0.8357377252182527,
+        "extent": 0.8306461538461538,
+        "major_axis_length": 466.2011558109447,
+        "minor_axis_length": 350.2482020935413,
+        "orientation": -1.5582648044768315
+      }
+    },
+    {
+      "bbox": [
+        74,
+        297,
+        3,
+        15
+      ],
+      "centroid": [
+        75.0,
+        304.0
+      ],
+      "area": 45.0,
+      "confidence": 0.1,
+      "class_name": "rock_like",
+      "features": {
+        "eccentricity": 0.9819805060619657,
+        "solidity": 1.0,
+        "extent": 1.0,
+        "major_axis_length": 17.281975195754296,
+        "minor_axis_length": 3.265986323710904,
+        "orientation": 0.0
+      }
+    },
+    {
+      "bbox": [
+        282,
+        567,
+        7,
+        7
+      ],
+      "centroid": [
+        284.7647058823529,
+        569.8235294117648
+      ],
+      "area": 34.0,
+      "confidence": 0.1,
+      "class_name": "rock_like",
+      "features": {
+        "eccentricity": 0.8024610809088748,
+        "solidity": 0.918918918918919,
+        "extent": 0.6938775510204082,
+        "major_axis_length": 8.679014394749636,
+        "minor_axis_length": 5.1788066053340716,
+        "orientation": -0.8202386900340053
+      }
+    },
+    {
+      "bbox": [
+        145,
+        583,
+        7,
+        7
+      ],
+      "centroid": [
+        147.78048780487805,
+        586.0975609756098
+      ],
+      "area": 41.0,
+      "confidence": 0.1,
+      "class_name": "rock_like",
+      "features": {
+        "eccentricity": 0.6361574569823605,
+        "solidity": 0.9534883720930233,
+        "extent": 0.8367346938775511,
+        "major_axis_length": 8.255883329558552,
+        "minor_axis_length": 6.369903222952143,
+        "orientation": 0.8664975801291394
+      }
+    },
+    {
+      "bbox": [
+        337,
+        583,
+        7,
+        8
+      ],
+      "centroid": [
+        339.77272727272725,
+        586.6590909090909
+      ],
+      "area": 44.0,
+      "confidence": 0.1,
+      "class_name": "rock_like",
+      "features": {
+        "eccentricity": 0.6697052202818851,
+        "solidity": 0.9565217391304348,
+        "extent": 0.7857142857142857,
+        "major_axis_length": 8.709072003909641,
+        "minor_axis_length": 6.467592348094501,
+        "orientation": -0.4634532549947548
+      }
+    },
+    {
+      "bbox": [
+        85,
+        586,
+        12,
+        14
+      ],
+      "centroid": [
+        90.62992125984252,
+        593.0708661417323
+      ],
+      "area": 127.0,
+      "confidence": 0.1,
+      "class_name": "rock_like",
+      "features": {
+        "eccentricity": 0.6736012668288776,
+        "solidity": 0.9136690647482014,
+        "extent": 0.7559523809523809,
+        "major_axis_length": 15.222257848657813,
+        "minor_axis_length": 11.250693782139159,
+        "orientation": 0.2544904184987575
+      }
+    },
+    {
+      "bbox": [
+        99,
+        586,
+        31,
+        14
+      ],
+      "centroid": [
+        111.71929824561404,
+        594.1438596491228
+      ],
+      "area": 285.0,
+      "confidence": 0.1,
+      "class_name": "rock_like",
+      "features": {
+        "eccentricity": 0.9136279572883962,
+        "solidity": 0.8636363636363636,
+        "extent": 0.6566820276497696,
+        "major_axis_length": 32.06607503360187,
+        "minor_axis_length": 13.036504338162464,
+        "orientation": 1.393819421683109
+      }
+    },
+    {
+      "bbox": [
+        154,
+        589,
+        5,
+        5
+      ],
+      "centroid": [
+        155.9090909090909,
+        591.2272727272727
+      ],
+      "area": 22.0,
+      "confidence": 0.1,
+      "class_name": "rock_like",
+      "features": {
+        "eccentricity": 0.3579789930628062,
+        "solidity": 0.9565217391304348,
+        "extent": 0.88,
+        "major_axis_length": 5.49379815626841,
+        "minor_axis_length": 5.129722174423958,
+        "orientation": 0.5880026035475687
+      }
+    },
+    {
+      "bbox": [
+        203,
+        591,
+        10,
+        9
+      ],
+      "centroid": [
+        208.44827586206895,
+        595.8103448275862
+      ],
+      "area": 58.0,
+      "confidence": 0.1,
+      "class_name": "rock_like",
+      "features": {
+        "eccentricity": 0.7931755544704671,
+        "solidity": 0.8405797101449275,
+        "extent": 0.6444444444444445,
+        "major_axis_length": 12.360678818986267,
+        "minor_axis_length": 7.527567543185341,
+        "orientation": -0.7644862368564824
+      }
+    },
+    {
+      "bbox": [
+        224,
+        592,
+        5,
+        4
+      ],
+      "centroid": [
+        226.0,
+        593.3333333333334
+      ],
+      "area": 18.0,
+      "confidence": 0.1,
+      "class_name": "rock_like",
+      "features": {
+        "eccentricity": 0.6123724356957945,
+        "solidity": 1.0,
+        "extent": 0.9,
+        "major_axis_length": 5.333333333333333,
+        "minor_axis_length": 4.216370213557839,
+        "orientation": 1.5707963267948966
+      }
+    },
+    {
+      "bbox": [
+        356,
+        594,
+        5,
+        6
+      ],
+      "centroid": [
+        357.88461538461536,
+        596.7307692307693
+      ],
+      "area": 26.0,
+      "confidence": 0.1,
+      "class_name": "rock_like",
+      "features": {
+        "eccentricity": 0.6734580836299312,
+        "solidity": 0.9629629629629629,
+        "extent": 0.8666666666666667,
+        "major_axis_length": 6.845744780916558,
+        "minor_axis_length": 5.060548505411128,
+        "orientation": 0.3919116807748401
+      }
+    },
+    {
+      "bbox": [
+        50,
+        595,
+        18,
+        5
+      ],
+      "centroid": [
+        58.098591549295776,
+        597.4084507042254
+      ],
+      "area": 71.0,
+      "confidence": 0.1,
+      "class_name": "rock_like",
+      "features": {
+        "eccentricity": 0.963400909437267,
+        "solidity": 0.8987341772151899,
+        "extent": 0.7888888888888889,
+        "major_axis_length": 19.079583185852275,
+        "minor_axis_length": 5.1145628962003995,
+        "orientation": 1.5440105635144477
+      }
+    },
+    {
+      "bbox": [
+        135,
+        595,
+        14,
+        5
+      ],
+      "centroid": [
+        142.03773584905662,
+        597.377358490566
+      ],
+      "area": 53.0,
+      "confidence": 0.1,
+      "class_name": "rock_like",
+      "features": {
+        "eccentricity": 0.9209727439515278,
+        "solidity": 0.9298245614035088,
+        "extent": 0.7571428571428571,
+        "major_axis_length": 13.778889512435635,
+        "minor_axis_length": 5.368627486077066,
+        "orientation": -1.4959910632815876
+      }
+    },
+    {
+      "bbox": [
+        292,
+        596,
+        7,
+        4
+      ],
+      "centroid": [
+        295.0,
+        597.6666666666666
+      ],
+      "area": 24.0,
+      "confidence": 0.1,
+      "class_name": "rock_like",
+      "features": {
+        "eccentricity": 0.7836039099693788,
+        "solidity": 0.9230769230769231,
+        "extent": 0.8571428571428571,
+        "major_axis_length": 7.118052168020874,
+        "minor_axis_length": 4.422166387140533,
+        "orientation": -1.5707963267948966
+      }
+    },
+    {
+      "bbox": [
+        338,
+        596,
+        5,
+        4
+      ],
+      "centroid": [
+        339.88235294117646,
+        597.7058823529412
+      ],
+      "area": 17.0,
+      "confidence": 0.1,
+      "class_name": "rock_like",
+      "features": {
+        "eccentricity": 0.5576059269303896,
+        "solidity": 0.9444444444444444,
+        "extent": 0.85,
+        "major_axis_length": 5.133511583357983,
+        "minor_axis_length": 4.261357712064667,
+        "orientation": 1.4056476493802699
+      }
+    },
+    {
+      "bbox": [
+        304,
+        597,
+        6,
+        3
+      ],
+      "centroid": [
+        306.75,
+        598.125
+      ],
+      "area": 16.0,
+      "confidence": 0.1,
+      "class_name": "rock_like",
+      "features": {
+        "eccentricity": 0.8888696647386813,
+        "solidity": 0.9411764705882353,
+        "extent": 0.8888888888888888,
+        "major_axis_length": 6.602897716712576,
+        "minor_axis_length": 3.025184579927621,
+        "orientation": -1.4386251069149754
+      }
+    }
+  ]
+}

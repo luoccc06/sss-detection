@@ -1,0 +1,10 @@
+numpy>=1.24
+opencv-python>=4.8
+scipy>=1.10
+scikit-image>=0.21
+Pillow>=10.0
+# 可选依赖
+# pip install ultralytics   # YOLOv8 深度学习检测
+# pip install pyxtf          # XTF 格式原生支持
+# pip install joblib         # SVM 模型加载
+# pip install imageio        # 替代图像加载后端
